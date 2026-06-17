@@ -1,0 +1,14 @@
+/* Write your CSS here */
+.full-container {
+  background-color: #ff8542;
+  padding: 50px;
+}
+
+.inside-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background-color: #ffffff;
+}
